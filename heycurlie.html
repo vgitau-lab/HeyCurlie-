@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/tab_logo.png">
+    <title>HeyCurlie!</title>
+    <style>
+        .custom-cursor-area:hover {
+        cursor: url('images/comb_pointer.png'), pointer;
+        }
+
+        html{
+            cursor: url('images/afro_pick_cursor.png') 16 16, auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logocontainer browncolor">
+            <img src="images/logo.png" alt = "HeyCurlie Logo" class="logo">
+        </div>
+    </header>   
+    <div class="navbuttoncontainer">
+    <a href="#aboutsection"> <button type ="button" class="circlebutton aboutbutton">
+        <img src="images/about_button.png" alt="about button">
+    </button>
+    </a>
+    <a href="#quizsection"><button type ="button" class="circlebutton hairquizbutton">
+        <img src="images/hair_quiz_button.png" alt="hair quiz button">
+    </button>
+    </a>
+    </div>
+    <div class="brownbg"id="aboutsection">
+        <div class="pinksection">
+            <h2 class="lilita-one-regular">
+                ✨Hey, Curlie~✨
+            </h2>
+            <p class="lilita-one-regular">
+                We know learning how to take care of your natural coils can be hard. But we're here to help!
+            <p class="lilita-one-regular">
+                Take the HeyCurlie hair quiz and find the best styles and tutorials best fit for your type of hair!
+                Whether it's 4C or 3B, low or high porosity, we have something for you!
+            </p>
+            <p class="lilita-one-regular">
+                Stay Curlie!🪮
+            </p>
+            </p>
+        </div>
+        <div class="sidepic">
+            <img src="images/side_pic.png">
+        </div>
+        </div>
+    <div class="pinkbg" id="quizsection">
+        <div class="brownsection">
+            <h1 class="quiztext" id="question1">
+                What's Your Hair Type?
+            </h1>
+            <h1 class="quiztext" id="quizheader">
+            ✨ Let's find your hair a match! ✨
+            </h1>
+            <button class="startbutton lilita-one-regular" id="quizbutton">
+                Start! ➜ 
+            </button>
+        <div class="selectcontainer">
+            <div class="option3b" id="type3b">
+                <img src="images/option_3b.png" alt="type 3b hair option">
+                <p class="lilita-one-regular">
+                    Type 3B
+                </p>
+            </div>
+            <div class="option3c" id="type3c">
+                <img src="images/option_3c.png" alt="type 3c hair option">
+                 <p class="lilita-one-regular">
+                    Type 3C
+                </p>
+            </div>
+            <div class="option4a" id="type4a">
+                <img src="images/option_4a.png" alt="type 4a hair option">
+                <p class="lilita-one-regular">
+                    Type 4A
+                </p>
+            </div>
+            <div class="option4b" id="type4b">
+                <img src="images/option_4b.png" alt ="type 4b hair option">
+                <p class="lilita-one-regular">
+                    Type 4B
+                </p>
+            </div>
+            <div class="option4c" id="type4c">
+                <img src="images/option_4c.png" alt="type 4c hair option">
+                <p class="lilita-one-regular">
+                    Type 4C
+                </p>
+            </div>
+        </div>
+            <button type="button" id="continuebutton">
+                Continue ➜ 
+            </button>
+        <h1 class="quiztext" id="question2">
+                What condition is your hair in?
+         </h1>
+        <div id="selectcontainer2">
+        <div class="optiondry" id="dry">
+                <img src="images/option_dry.png" alt="dry option">
+                <p class="lilita-one-regular">
+                    Dry Hair
+                </p>
+        </div>
+        <div class="optionoily" id="oily">
+                <img src="images/option_oily.png" alt="oily option">
+                <p class="lilita-one-regular">
+                    Oily Hair
+                </p>
+        </div>
+        </div>
+        <h1 class="quiztext" id="question3">
+                How dense is your hair?
+         </h1>
+         <div id="selectcontainer3">
+            <div class="highdensity" id="dense">
+                <img src="images/option_highdensity.png" alt="high density option">
+                <p class="lilita-one-regular">
+                    Dense Hair
+                </p>
+            </div>
+            <div class="lowdensity" id="thin">
+                <img src="images/option_lowdensity.png" alt="low density option">
+                <p class="lilita-one-regular">
+                    Thin Hair
+                </p>
+            </div>
+         </div>
+         <div id="resultcontainer">
+            <h1 id="result-title" class="quiztext">Your Results</h1>
+            <div class="video-row">
+                <div class="video-card">
+                    <p id="style1" class="lilita-one-regular">Style 1</p>
+                    <iframe id="video1" width="300" height="200" src="" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <div class="video-card">
+                    <p id="style2" class="lilita-one-regular">Style 2</p>
+                    <iframe id="video2" width="300" height="200" src="" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <div class="video-card">
+                    <p id="style3" class="lilita-one-regular">Style 3</p>
+                    <iframe id="video3" width="300" height="200" src="" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+            </div>
+        </div> 
+    <div class="footer">
+        <footer>
+            <p class="lilita-one-regular">
+                Made with 🩷 by Sevyn
+            </p>
+        </footer>
+    </div> 
+    </div> 
+    </div> 
+
+
+<script src="quiz.js"></script>
+</body>
+</html>
